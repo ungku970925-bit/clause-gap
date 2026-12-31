@@ -1,0 +1,295 @@
+{
+  "id": "harunote_kr",
+  "label": "Haru Note (KR)",
+  "short_label": "하루노트",
+  "locale": "ko",
+  "synthetic": true,
+  "headline": "화면은 '언제든 무료로 해지'라고 했지만, 약관 제4조는 잔여 요금의 30%를 위약금으로 부릅니다.",
+  "service": {
+    "name": "하루노트 프리미엄",
+    "provider": "하루노트 주식회사",
+    "contact": "help@harunote.example",
+    "currency": "KRW",
+    "plan_label": "12개월 약정 · 매월 결제"
+  },
+  "screen": {
+    "title": "하루노트 프리미엄 가입 화면",
+    "image": "/demo/harunote_kr_screen.svg",
+    "width": 1000,
+    "height": 1250,
+    "text": "하루노트\n로그인\nPREMIUM\n3일 무료 체험 시작하기\nAI 요약과 무제한 노트를 3일 동안 무료로 써보세요.\n월 9,900원\n첫 달 0원\n이후 매월 9,900원 결제\n✓ 언제든 무료로 해지할 수 있어요\n✓ 3일 무료 체험 후 자동 결제\n✓ 모든 기기에서 자동 동기화 · 언제든 내보내기\n무료로 시작하기\n가입 시 이용약관 및 개인정보 처리방침에 동의하게 됩니다.\n하루노트 주식회사 · 대표 홍길동 · 사업자등록번호 000-00-00000\n서울특별시 예시구 예시로 1 · help@harunote.example\n카드 등록 없이 3일 무료 체험 시작"
+  },
+  "terms": {
+    "title": "하루노트 이용약관 (v1.3)",
+    "effective": "2027-01-01",
+    "pages": [
+      {
+        "page": 1,
+        "heading": "제1조 목적 · 제2조 구독 및 결제",
+        "text": "하루노트 이용약관 — 버전 1.3 (시행일 2027년 1월 1일)\n\n제1조 (목적)\n본 약관은 하루노트 주식회사(이하 \"회사\")가 제공하는 하루노트 프리미엄 서비스의 이용 조건을 정합니다.\n\n제2조 (구독 및 결제)\n① 프리미엄 이용권은 12개월 약정으로 제공되며, 월 이용요금 9,900원은 약정 기간 동안 매월 청구됩니다.\n② 구독은 별도 해지 의사표시가 없는 한 12개월 단위로 자동 갱신됩니다.\n③ 결제는 가입 시 등록한 결제수단으로 매월 같은 날짜에 이루어집니다."
+      },
+      {
+        "page": 2,
+        "heading": "제3조 무료 체험 · 제4조 중도 해지 및 위약금 · 제5조 환불",
+        "text": "제3조 (무료 체험)\n① 3일 무료 체험 기간이 종료되면 이용자는 자동으로 12개월 유료 약정에 전환되며, 체험 종료 전날까지 해지하지 않은 경우 제1회 월 이용요금 9,900원이 즉시 청구됩니다.\n\n제4조 (중도 해지 및 위약금)\n① 이용자가 12개월 약정 기간 만료 전 해지하는 경우, 잔여 약정 기간의 월 이용요금 총액의 30%에 해당하는 금액을 위약금으로 지급하여야 한다.\n② 위약금은 해지 신청 시점에 일괄 청구됩니다.\n\n제5조 (환불)\n① 결제일로부터 7일이 경과한 후에는 이용하지 않은 기간에 대한 요금을 환불하지 않는다."
+      },
+      {
+        "page": 3,
+        "heading": "제6조 책임의 제한 · 제7조 회사의 해지 · 제8조 재판관할 · 제9조 개인정보 · 제10조 사업자 정보",
+        "text": "제6조 (책임의 제한)\n회사는 서비스 이용과 관련하여 발생한 모든 손해에 대하여 책임을 지지 않는다.\n\n제7조 (회사의 해지)\n회사는 이용자가 본 약관을 위반한 경우 사전 통지 없이 즉시 서비스를 해지할 수 있으며, 이 경우 잔여 요금은 환불하지 않는다.\n\n제8조 (재판관할)\n본 약관과 관련된 모든 분쟁은 회사의 본점 소재지를 관할하는 법원을 전속 관할 법원으로 하며, 이용자는 집단소송에 참여하지 않는다.\n\n제9조 (개인정보)\n회사는 서비스 개선을 위하여 제휴사의 분석 도구를 이용할 수 있으며, 이 과정에서 이용자의 기록이 해외 서버로 이전될 수 있다.\n\n제10조 (사업자 정보)\n상호: 하루노트 주식회사 · 대표: 홍길동 · 사업자등록번호: 000-00-00000 · 주소: 서울특별시 예시구 예시로 1 · 연락처: help@harunote.example"
+      }
+    ]
+  },
+  "extraction": {
+    "note": "Recorded model extraction — the JSON Nemotron 3.5 Super VL returns in live mode, replayed here so the demo runs without an API key. Clause K9 is deliberately a hallucinated paraphrase of the privacy clause (its wording is reversed) so the grounding verifier drops it and the privacy rule stays Unverified.",
+    "claims": [
+      {
+        "id": "C1",
+        "text": "언제든 무료로 해지할 수 있어요",
+        "box": [
+          146,
+          499.2,
+          720,
+          545.6
+        ],
+        "topic": "termination",
+        "product_name": "하루노트 프리미엄",
+        "plan_name": "PREMIUM",
+        "price": "월 9,900원",
+        "applies_to": "하루노트 프리미엄 신규 가입자"
+      },
+      {
+        "id": "C2",
+        "text": "첫 달 0원",
+        "box": [
+          606,
+          358.4,
+          854,
+          430.4
+        ],
+        "topic": "price",
+        "product_name": "하루노트 프리미엄",
+        "plan_name": "PREMIUM",
+        "price": "월 9,900원",
+        "applies_to": "하루노트 프리미엄 신규 가입자"
+      },
+      {
+        "id": "C3",
+        "text": "3일 무료 체험 후 자동 결제",
+        "box": [
+          146,
+          566.4,
+          660,
+          612.8
+        ],
+        "topic": "trial",
+        "product_name": "하루노트 프리미엄",
+        "plan_name": "PREMIUM",
+        "price": "월 9,900원",
+        "applies_to": "하루노트 프리미엄 신규 가입자"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "K1",
+        "ref": "제2조 ①",
+        "page": 1,
+        "topic": "price",
+        "quote": "프리미엄 이용권은 12개월 약정으로 제공되며, 월 이용요금 9,900원은 약정 기간 동안 매월 청구됩니다.",
+        "box": [
+          80.0,
+          680.0,
+          920.0,
+          764.5
+        ],
+        "applies_to": "하루노트 프리미엄 이용자 (12개월 약정)",
+        "exceptions": [],
+        "effective_date": "2027-01-01"
+      },
+      {
+        "id": "K2",
+        "ref": "제2조 ②",
+        "page": 1,
+        "topic": "auto_renewal",
+        "quote": "구독은 별도 해지 의사표시가 없는 한 12개월 단위로 자동 갱신됩니다.",
+        "box": [
+          80.0,
+          791.1,
+          920.0,
+          875.6
+        ],
+        "applies_to": "하루노트 프리미엄 이용자 (12개월 약정)",
+        "exceptions": [],
+        "effective_date": "2027-01-01"
+      },
+      {
+        "id": "K3",
+        "ref": "제3조 ①",
+        "page": 2,
+        "topic": "trial",
+        "quote": "3일 무료 체험 기간이 종료되면 이용자는 자동으로 12개월 유료 약정에 전환되며, 체험 종료 전날까지 해지하지 않은 경우 제1회 월 이용요금 9,900원이 즉시 청구됩니다.",
+        "box": [
+          80.0,
+          124.4,
+          920.0,
+          208.9
+        ],
+        "applies_to": "하루노트 프리미엄 이용자 (3일 무료 체험)",
+        "exceptions": [
+          "체험 종료 전날까지 해지하지 않은 경우"
+        ],
+        "effective_date": "2027-01-01"
+      },
+      {
+        "id": "K4",
+        "ref": "제4조 ①",
+        "page": 2,
+        "topic": "termination_fee",
+        "quote": "이용자가 12개월 약정 기간 만료 전 해지하는 경우, 잔여 약정 기간의 월 이용요금 총액의 30%에 해당하는 금액을 위약금으로 지급하여야 한다.",
+        "box": [
+          80.0,
+          457.7,
+          920.0,
+          542.3
+        ],
+        "applies_to": "하루노트 프리미엄 이용자 (12개월 약정)",
+        "exceptions": [],
+        "effective_date": "2027-01-01"
+      },
+      {
+        "id": "K5",
+        "ref": "제5조 ①",
+        "page": 2,
+        "topic": "refund",
+        "quote": "결제일로부터 7일이 경과한 후에는 이용하지 않은 기간에 대한 요금을 환불하지 않는다.",
+        "box": [
+          80.0,
+          902.2,
+          920.0,
+          986.7
+        ],
+        "applies_to": "하루노트 프리미엄 이용자",
+        "exceptions": [],
+        "effective_date": "2027-01-01"
+      },
+      {
+        "id": "K6",
+        "ref": "제6조",
+        "page": 3,
+        "topic": "liability",
+        "quote": "회사는 서비스 이용과 관련하여 발생한 모든 손해에 대하여 책임을 지지 않는다.",
+        "box": [
+          80.0,
+          80.0,
+          920.0,
+          134.3
+        ],
+        "applies_to": "하루노트 프리미엄 이용자",
+        "exceptions": [],
+        "effective_date": "2027-01-01"
+      },
+      {
+        "id": "K7",
+        "ref": "제7조",
+        "page": 3,
+        "topic": "termination_by_company",
+        "quote": "회사는 이용자가 본 약관을 위반한 경우 사전 통지 없이 즉시 서비스를 해지할 수 있으며, 이 경우 잔여 요금은 환불하지 않는다.",
+        "box": [
+          80.0,
+          294.3,
+          920.0,
+          348.5
+        ],
+        "applies_to": "하루노트 프리미엄 이용자",
+        "exceptions": [],
+        "effective_date": "2027-01-01"
+      },
+      {
+        "id": "K8",
+        "ref": "제8조",
+        "page": 3,
+        "topic": "jurisdiction",
+        "quote": "본 약관과 관련된 모든 분쟁은 회사의 본점 소재지를 관할하는 법원을 전속 관할 법원으로 하며, 이용자는 집단소송에 참여하지 않는다.",
+        "box": [
+          80.0,
+          508.6,
+          920.0,
+          562.8
+        ],
+        "applies_to": "하루노트 프리미엄 이용자",
+        "exceptions": [],
+        "effective_date": "2027-01-01"
+      },
+      {
+        "id": "K9",
+        "ref": "제9조 (추출 후보)",
+        "page": 3,
+        "topic": "privacy_third_party",
+        "quote": "회사는 이용자의 별도 동의를 받아 개인정보를 제3자에게 제공하며, 국외 이전 사실을 고지한다.",
+        "box": [
+          80,
+          610,
+          920,
+          700
+        ],
+        "applies_to": "하루노트 프리미엄 이용자",
+        "exceptions": [],
+        "effective_date": "2027-01-01"
+      },
+      {
+        "id": "K10",
+        "ref": "제10조",
+        "page": 3,
+        "topic": "business_info",
+        "quote": "상호: 하루노트 주식회사 · 대표: 홍길동 · 사업자등록번호: 000-00-00000 · 주소: 서울특별시 예시구 예시로 1 · 연락처: help@harunote.example",
+        "box": [
+          80.0,
+          937.2,
+          920.0,
+          991.4
+        ],
+        "applies_to": "하루노트 프리미엄 이용자",
+        "exceptions": [],
+        "effective_date": "2027-01-01"
+      }
+    ],
+    "mismatch_candidates": [
+      {
+        "id": "M1",
+        "claim": "C1",
+        "clause": "K4",
+        "kind": "contradiction",
+        "why": "화면은 '언제든 무료로 해지할 수 있어요'라고 약속하지만, 제4조 ①은 약정 만료 전 해지 시 잔여 약정 기간 월 이용요금 총액의 30%를 위약금으로 요구합니다."
+      },
+      {
+        "id": "M2",
+        "claim": "C2",
+        "clause": "K3",
+        "kind": "contradiction",
+        "why": "화면은 '첫 달 0원'을 내세우지만, 제3조 ①은 무료 체험이 끝나는 날 제1회 월 이용요금 9,900원이 즉시 청구된다고 정합니다."
+      },
+      {
+        "id": "M3",
+        "claim": "C3",
+        "clause": "K9",
+        "kind": "contradiction",
+        "why": "화면이 자동 결제를 알리지 않는다는 후보 — 인용한 제9조 문구가 원문과 일치하지 않아 검증에서 탈락합니다."
+      }
+    ]
+  },
+  "contract": {
+    "monthly_fee": 9900,
+    "currency": "KRW",
+    "contract_months": 12,
+    "penalty_rate": 0.3,
+    "withdrawal_window_days": 7,
+    "elapsed_days": 5,
+    "basis": {
+      "penalty_clause": "K4",
+      "penalty_ref": "제4조 ①",
+      "penalty_quote": "이용자가 12개월 약정 기간 만료 전 해지하는 경우, 잔여 약정 기간의 월 이용요금 총액의 30%에 해당하는 금액을 위약금으로 지급하여야 한다.",
+      "withdrawal_ref": "전자상거래법 제17조 (7일 청약철회)"
+    }
+  },
+  "jurisdiction": "KR"
+}

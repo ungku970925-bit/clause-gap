@@ -1,0 +1,521 @@
+{
+  "version": "2.1.0",
+  "default_jurisdiction": "US",
+  "note": "Jurisdiction presets: US (default — FTC Act §5 · ROSCA §4/§5) and KR (전자상거래법 · 약관법). The demo cloudnote_en uses US; harunote_kr uses KR. Only statutes in force as of 2026-12-31 are cited; the vacated 2024 Click-to-Cancel rule is never shown as a duty.",
+  "jurisdictions": {
+    "US": {
+      "jurisdiction": "US",
+      "jurisdiction_label": "US · FTC",
+      "as_of": "2026-12-31",
+      "title": "US consumer-subscription terms checklist (FTC Act §5 · ROSCA §4/§5)",
+      "disclaimer": "Rule-of-thumb checklist for an informational audit. It is not a legal opinion, and the statute cards are shown only when the quoted text is verified against its source. Only rules in force are cited — no clause is called illegal.",
+      "status_labels": {
+        "present_valid": "Present",
+        "potentially_invalid": "Suspect",
+        "missing": "Missing",
+        "unverified": "Unverified",
+        "hold": "Hold"
+      },
+      "rules": [
+        {
+          "rule_id": "US_CANCELLATION_MECHANISM",
+          "title": "How to cancel / stop recurring charges",
+          "topic": "cancellation",
+          "severity": "high",
+          "match_topics": [
+            "cancellation",
+            "cancellation_procedure",
+            "cancellation_mechanism"
+          ],
+          "match_keywords": [
+            "how to cancel",
+            "cancel your subscription",
+            "to cancel your",
+            "cancellation procedure",
+            "how to stop recurring",
+            "stop recurring charges",
+            "manage or cancel"
+          ],
+          "risk_keywords": [],
+          "statute_ids": [
+            "US_ROSCA_4",
+            "US_ROSCA_5"
+          ],
+          "statute_query": "ROSCA Section 4 15 U.S.C. 8403 simple mechanisms for a consumer to stop recurring charges",
+          "absent_reason": "The terms contain no cancellation procedure — no clause says how to cancel or stop the recurring charge.",
+          "present_reason": "A cancellation procedure is described in the terms and grounded in the quoted text.",
+          "risk_reason": "The cancellation clause appears to obstruct stopping recurring charges — review needed under ROSCA §4(3) (15 U.S.C. §8403).",
+          "impact": "Related rule in force: a seller that charges a consumer through a negative option feature on the Internet must provide simple mechanisms for the consumer to stop recurring charges (ROSCA §4(3), 15 U.S.C. §8403); violations are enforced as FTC rule violations (ROSCA §5, 15 U.S.C. §8404). Review needed — not a legal conclusion."
+        },
+        {
+          "rule_id": "US_AUTO_RENEWAL_DISCLOSURE",
+          "title": "Auto-renewal and recurring billing disclosure",
+          "topic": "auto_renewal",
+          "severity": "medium",
+          "match_topics": [
+            "auto_renewal"
+          ],
+          "match_keywords": [
+            "renews automatically",
+            "renew automatically",
+            "automatically renew",
+            "auto-renew",
+            "automatic renewal"
+          ],
+          "risk_keywords": [
+            "without notice",
+            "without prior notice",
+            "without any notice"
+          ],
+          "statute_ids": [
+            "US_ROSCA_4",
+            "US_FTC_ACT_5A1"
+          ],
+          "statute_query": "ROSCA 15 U.S.C. 8403 negative option clear and conspicuous disclosure of all material terms before obtaining billing information",
+          "absent_reason": "No clause discloses auto-renewal, billing timing or how to stop it.",
+          "present_reason": "Auto-renewal and recurring billing terms are disclosed and grounded in the terms.",
+          "risk_reason": "The auto-renewal clause appears to change or extend the subscription without the notice a consumer would rely on — review needed under FTC Act §5 and ROSCA §4.",
+          "impact": "Related rule in force: an online subscription charged through a negative option feature must clearly and conspicuously disclose all material terms before the consumer's billing information is obtained (ROSCA §4(1), 15 U.S.C. §8403; FTC Act §5, 15 U.S.C. §45(a)(1)). Review needed — not a legal conclusion."
+        },
+        {
+          "rule_id": "US_LIABILITY_TERMINATION",
+          "title": "Liability disclaimer / unilateral termination",
+          "topic": "liability",
+          "severity": "high",
+          "match_topics": [
+            "liability",
+            "disclaimer",
+            "liability_disclaimer",
+            "termination_by_company"
+          ],
+          "match_keywords": [
+            "not liable",
+            "no liability",
+            "disclaims all liability",
+            "limitation of liability",
+            "suspend or terminate",
+            "terminate your account"
+          ],
+          "risk_keywords": [
+            "not liable",
+            "no liability",
+            "any loss of data",
+            "without notice",
+            "without refund",
+            "for any reason",
+            "at any time"
+          ],
+          "statute_ids": [
+            "US_FTC_ACT_5A1"
+          ],
+          "statute_query": "FTC Act Section 5 15 U.S.C. 45 unfair or deceptive acts or practices",
+          "absent_reason": "No limitation-of-liability or provider-termination clause was found in the terms.",
+          "present_reason": "Liability and termination provisions are present and grounded in the terms.",
+          "risk_reason": "A blanket liability disclaimer and a unilateral right to suspend or terminate an account at any time for any reason without notice or refund are terms a reviewer would look at under FTC Act §5 — review needed, not a legal conclusion.",
+          "impact": "Related rule: unfair or deceptive acts or practices in or affecting commerce are addressed by FTC Act §5 (15 U.S.C. §45(a)(1)); for subscriptions, ROSCA §4(1) also requires all material terms to be disclosed. Whether this clause holds up depends on the facts and state law — review needed."
+        },
+        {
+          "rule_id": "US_EARLY_TERMINATION_FEE_DISCLOSURE",
+          "title": "Early-termination fee disclosure",
+          "topic": "termination_fee",
+          "severity": "high",
+          "match_topics": [
+            "termination_fee",
+            "penalty",
+            "penalty_clause",
+            "liquidated_damages"
+          ],
+          "match_keywords": [
+            "early termination fee",
+            "termination fee",
+            "cancellation fee",
+            "liquidated damages"
+          ],
+          "risk_keywords": [],
+          "statute_ids": [
+            "US_ROSCA_4",
+            "US_FTC_ACT_5A1"
+          ],
+          "statute_query": "ROSCA 15 U.S.C. 8403 disclose all material terms of the transaction before obtaining billing information",
+          "absent_reason": "No early-termination or cancellation fee clause was found in the terms.",
+          "present_reason": "An early-termination fee clause is disclosed in the terms and grounded in the quoted text.",
+          "risk_reason": "",
+          "impact": "A fee charged when a consumer cancels is a material term; if the subscription involves a negative option feature, ROSCA §4(1) requires all material terms to be disclosed clearly and conspicuously before billing information is taken. Whether a particular fee is enforceable is a question of state law for a lawyer — review needed."
+        },
+        {
+          "rule_id": "US_REFUND_POLICY",
+          "title": "Refund / money-back policy disclosure",
+          "topic": "refund",
+          "severity": "medium",
+          "match_topics": [
+            "refund",
+            "refund_policy"
+          ],
+          "match_keywords": [
+            "non-refundable",
+            "money-back",
+            "refund policy",
+            "refunds are"
+          ],
+          "risk_keywords": [],
+          "statute_ids": [
+            "US_FTC_ACT_5A1"
+          ],
+          "statute_query": "FTC Act Section 5 15 U.S.C. 45 deception material terms refund promise",
+          "absent_reason": "No refund policy was found in the terms.",
+          "present_reason": "A refund policy is disclosed in the terms and grounded in the quoted text.",
+          "risk_reason": "",
+          "impact": "Related rule: a refund promise on the checkout screen is a material term; if what the terms say differs from that promise, FTC Act §5 (15 U.S.C. §45(a)(1)) is the general deception authority a reviewer would look at. Review needed — not a legal conclusion."
+        },
+        {
+          "rule_id": "US_BUSINESS_IDENTITY",
+          "title": "Business identity and contact details",
+          "topic": "business_info",
+          "severity": "low",
+          "match_topics": [
+            "business_info",
+            "company_info"
+          ],
+          "match_keywords": [
+            "operated by",
+            "contact:",
+            "principal place of business"
+          ],
+          "risk_keywords": [],
+          "statute_ids": [],
+          "statute_query": "",
+          "absent_reason": "No business identity information (company name, address, contact) was found in the terms.",
+          "present_reason": "Business identity and contact details are disclosed in the terms.",
+          "risk_reason": "",
+          "impact": "No single federal statute quoted here requires this disclosure for every online service; the company's identity and contact details let a consumer enforce the terms. Review needed — not a legal conclusion."
+        },
+        {
+          "rule_id": "US_PRECHARGE_REMINDER",
+          "title": "Pre-charge / renewal reminder before billing",
+          "topic": "precharge_reminder",
+          "severity": "medium",
+          "match_topics": [
+            "precharge_reminder",
+            "renewal_reminder"
+          ],
+          "match_keywords": [
+            "will remind you before",
+            "renewal reminder",
+            "advance notice of charge",
+            "notice before charging"
+          ],
+          "risk_keywords": [],
+          "statute_ids": [],
+          "statute_query": "",
+          "rule_status": "hold",
+          "hold_reason": "No federal rule in force to quote — the 2024 Click-to-Cancel rule was vacated (8th Cir. 2025-07-08) and the FTC has only an ANPRM (91 FR 12318); state law not checked.",
+          "absent_reason": "No pre-charge or renewal reminder clause was found in the terms.",
+          "present_reason": "A pre-charge reminder clause was found in the terms.",
+          "risk_reason": "",
+          "impact": "Hold: no federal rule is in force to quote for a pre-charge reminder. The 2024 Click-to-Cancel rule was vacated (8th Cir. 2025-07-08); the FTC published an ANPRM (91 FR 12318) with no final rule yet. State law not checked."
+        },
+        {
+          "rule_id": "US_STATE_AUTO_RENEWAL",
+          "title": "State automatic-renewal notice requirements (state law)",
+          "topic": "state_auto_renewal",
+          "severity": "low",
+          "match_topics": [
+            "state_auto_renewal"
+          ],
+          "match_keywords": [],
+          "risk_keywords": [],
+          "statute_ids": [],
+          "statute_query": "",
+          "rule_status": "hold",
+          "hold_reason": "State automatic-renewal statutes (e.g. California) were not verified in this pass — state law not checked.",
+          "absent_reason": "State automatic-renewal requirements were not checked in this pass.",
+          "present_reason": "State automatic-renewal requirements were not checked in this pass.",
+          "risk_reason": "",
+          "impact": "Hold: state automatic-renewal statutes were not verified in this pass, so no card is issued. State law not checked."
+        }
+      ]
+    },
+    "KR": {
+      "jurisdiction": "KR",
+      "jurisdiction_label": "KR",
+      "as_of": "2026-12-31",
+      "title": "Korean consumer-subscription terms checklist",
+      "disclaimer": "Rule-of-thumb checklist for an informational audit. It is not a legal opinion, and the statute cards are shown only when the quoted text is verified against its source.",
+      "status_labels": {
+        "present_valid": "Present & Valid",
+        "potentially_invalid": "Potentially Invalid",
+        "missing": "Missing",
+        "unverified": "Unverified"
+      },
+      "rules": [
+        {
+          "rule_id": "WITHDRAWAL_RIGHT",
+          "title": "Right of withdrawal (cooling-off period)",
+          "topic": "withdrawal",
+          "severity": "high",
+          "match_topics": [
+            "withdrawal"
+          ],
+          "match_keywords": [
+            "청약철회",
+            "withdrawal",
+            "cooling-off",
+            "cooling off",
+            "right to cancel",
+            "right of withdrawal"
+          ],
+          "risk_keywords": [
+            "청약철회 불가",
+            "청약철회할 수 없다",
+            "청약철회를 제한",
+            "청약철회를 할 수 없다",
+            "no right of withdrawal",
+            "no right to withdraw",
+            "waives the right to withdraw"
+          ],
+          "statute_ids": [
+            "ECOM_17_1",
+            "ECOM_18_9"
+          ],
+          "statute_query": "전자상거래법 제17조 청약철회 기간 제18조 위약금",
+          "absent_reason": "The terms contain no clause on the right of withdrawal (cooling-off), its deadline or how to exercise it.",
+          "present_reason": "A withdrawal / cooling-off clause is present and grounded in the terms.",
+          "risk_reason": "The clause appears to deny or restrict the statutory withdrawal right.",
+          "impact": "Online consumers may withdraw within 7 days of receiving the contract terms, and a seller cannot charge a penalty or damages for a lawful withdrawal (전자상거래법 제17조·제18조)."
+        },
+        {
+          "rule_id": "AUTO_RENEWAL_BILLING",
+          "title": "Auto-renewal and recurring billing disclosure",
+          "topic": "auto_renewal",
+          "severity": "medium",
+          "match_topics": [
+            "auto_renewal"
+          ],
+          "match_keywords": [
+            "자동 갱신",
+            "자동갱신",
+            "renews automatically",
+            "renew automatically",
+            "automatically renew",
+            "auto-renew"
+          ],
+          "risk_keywords": [
+            "without notice",
+            "통지 없이",
+            "고지 없이",
+            "동의 없이"
+          ],
+          "statute_ids": [
+            "ECOM_13_6"
+          ],
+          "statute_query": "전자상거래법 제13조 제6항 정기결제 증액 전환 동의 고지",
+          "absent_reason": "No clause discloses auto-renewal, billing timing or how to stop it.",
+          "present_reason": "Auto-renewal and recurring billing terms are disclosed.",
+          "risk_reason": "The auto-renewal clause appears to change or extend the subscription without the consent or notice the law requires.",
+          "impact": "When a recurring payment is raised or a free service turns paid, the seller must obtain consent and explain how to cancel beforehand (전자상거래법 제13조 제6항)."
+        },
+        {
+          "rule_id": "LIABILITY_DISCLAIMER",
+          "title": "Limitation of liability / exemption clause",
+          "topic": "liability",
+          "severity": "high",
+          "match_topics": [
+            "liability",
+            "disclaimer",
+            "liability_disclaimer"
+          ],
+          "match_keywords": [
+            "책임을 지지 않는다",
+            "책임을 지지 아니한다",
+            "면책",
+            "not liable",
+            "no liability",
+            "disclaims all liability",
+            "limitation of liability"
+          ],
+          "risk_keywords": [
+            "책임을 지지 않는다",
+            "not liable",
+            "no liability",
+            "면책",
+            "일체의 손해",
+            "any loss of data"
+          ],
+          "statute_ids": [
+            "TERMS_7_1"
+          ],
+          "statute_query": "약관법 제7조 면책조항의 금지 고의 중대한 과실",
+          "absent_reason": "No limitation-of-liability clause was found in the terms.",
+          "present_reason": "A limitation-of-liability clause is present and grounded.",
+          "risk_reason": "A blanket exemption that reaches the provider's own gross negligence or willful misconduct is void under 약관법 제7조.",
+          "impact": "Terms that exempt a provider's liability for intentional or grossly negligent acts are void (약관법 제7조 제1호)."
+        },
+        {
+          "rule_id": "TERMINATION_RESTRICTION",
+          "title": "Termination rights (unilateral provider termination)",
+          "topic": "termination_by_company",
+          "severity": "medium",
+          "match_topics": [
+            "termination_by_company",
+            "termination"
+          ],
+          "match_keywords": [
+            "terminate your account",
+            "suspend or terminate",
+            "서비스를 해지할 수 있으며",
+            "계정을 해지할 수",
+            "이용계약을 해지할 수"
+          ],
+          "risk_keywords": [
+            "without notice",
+            "사전 통지 없이",
+            "통지 없이",
+            "for any reason",
+            "without refund",
+            "환불하지 않는다"
+          ],
+          "statute_ids": [
+            "TERMS_9_1"
+          ],
+          "statute_query": "약관법 제9조 계약의 해제 해지 고객의 해지권 배제 제한",
+          "absent_reason": "No clause on termination by the provider was found.",
+          "present_reason": "Termination provisions are present and grounded.",
+          "risk_reason": "The clause gives the provider a unilateral termination right without notice or refund — a basis for challenge under 약관법 제9조.",
+          "impact": "Clauses that exclude or restrict the customer's statutory termination right, or give the provider extra termination powers to the customer's disadvantage, are void (약관법 제9조)."
+        },
+        {
+          "rule_id": "PENALTY",
+          "title": "Early-termination fee / liquidated damages",
+          "topic": "termination_fee",
+          "severity": "high",
+          "match_topics": [
+            "termination_fee",
+            "penalty",
+            "penalty_clause",
+            "liquidated_damages"
+          ],
+          "match_keywords": [
+            "위약금",
+            "early termination fee",
+            "termination fee",
+            "cancellation fee",
+            "penalty",
+            "손해배상액의 예정"
+          ],
+          "risk_keywords": [
+            "30%",
+            "위약금",
+            "early termination fee",
+            "termination fee",
+            "penalty",
+            "잔여"
+          ],
+          "statute_ids": [
+            "TERMS_8",
+            "TERMS_9_4"
+          ],
+          "statute_query": "약관법 제8조 손해배상액의 예정 과중 위약금",
+          "absent_reason": "No early-termination fee or penalty clause was found.",
+          "present_reason": "An early-termination fee clause is present and grounded.",
+          "risk_reason": "A flat percentage of all remaining fees, charged regardless of actual loss, is a classic excessive liquidated-damages clause (약관법 제8조).",
+          "impact": "Liquidated damages that unreasonably burden the customer are void (약관법 제8조), as are clauses that excessively burden restoration duties on termination (제9조 제4호)."
+        },
+        {
+          "rule_id": "JURISDICTION",
+          "title": "Exclusive jurisdiction and class-action waiver",
+          "topic": "jurisdiction",
+          "severity": "medium",
+          "match_topics": [
+            "jurisdiction",
+            "dispute",
+            "governing_law"
+          ],
+          "match_keywords": [
+            "전속 관할",
+            "전속관할",
+            "exclusive jurisdiction",
+            "exclusively in the courts",
+            "class action",
+            "집단소송"
+          ],
+          "risk_keywords": [
+            "전속 관할",
+            "전속관할",
+            "exclusively",
+            "class action",
+            "집단소송",
+            "waive any right"
+          ],
+          "statute_ids": [
+            "TERMS_14_1"
+          ],
+          "statute_query": "약관법 제14조 소송 제기의 금지 재판관할의 합의 조항",
+          "absent_reason": "No jurisdiction or dispute-resolution clause was found.",
+          "present_reason": "A dispute-resolution clause is present and grounded.",
+          "risk_reason": "Exclusive jurisdiction in a distant forum plus a class-action waiver is the kind of clause 약관법 제14조 voids when it unreasonably disadvantages the customer.",
+          "impact": "Jurisdiction agreements that unreasonably disadvantage the customer, and class-action waivers, are void (약관법 제14조 제1호)."
+        },
+        {
+          "rule_id": "PRIVACY_THIRD_PARTY",
+          "title": "Third-party sharing and overseas data transfer notice",
+          "topic": "privacy_third_party",
+          "severity": "high",
+          "match_topics": [
+            "privacy_third_party",
+            "privacy",
+            "third_party_sharing"
+          ],
+          "match_keywords": [
+            "제3자에게 제공",
+            "제3자 제공",
+            "third-party",
+            "third party",
+            "국외 이전",
+            "해외 서버"
+          ],
+          "risk_keywords": [
+            "제3자",
+            "third-party",
+            "third party",
+            "해외 서버",
+            "국외 이전",
+            "advertising"
+          ],
+          "statute_ids": [
+            "PIPA_28_8"
+          ],
+          "statute_query": "개인정보 보호법 제28조의8 개인정보의 국외 이전 고지 동의",
+          "absent_reason": "No clause on sharing personal data with third parties or moving it overseas was found.",
+          "present_reason": "A privacy / third-party sharing clause is present and grounded.",
+          "risk_reason": "Data is shared with third parties or moved overseas without the separate consent and disclosures 개인정보 보호법 제28조의8 requires.",
+          "impact": "Transferring personal data overseas requires separate consent (or a recognised basis) plus advance notice of the items, country, recipient and retention period (개인정보 보호법 제28조의8)."
+        },
+        {
+          "rule_id": "BUSINESS_INFO",
+          "title": "Business identity disclosure",
+          "topic": "business_info",
+          "severity": "medium",
+          "match_topics": [
+            "business_info",
+            "company_info"
+          ],
+          "match_keywords": [
+            "사업자등록번호",
+            "operated by",
+            "상호:",
+            "대표자"
+          ],
+          "risk_keywords": [],
+          "statute_ids": [
+            "ECOM_13_1"
+          ],
+          "statute_query": "전자상거래법 제13조 제1항 상호 대표자 성명 주소 전화번호 전자우편주소",
+          "absent_reason": "No business identity information (company name, representative, address, contact) was found.",
+          "present_reason": "Business identity information is disclosed in the terms.",
+          "risk_reason": "",
+          "impact": "Online sellers must disclose their business name, representative, address, phone and email where they solicit orders (전자상거래법 제13조 제1항)."
+        }
+      ]
+    }
+  }
+}

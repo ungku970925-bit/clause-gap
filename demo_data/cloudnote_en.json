@@ -1,0 +1,435 @@
+{
+  "id": "cloudnote_en",
+  "label": "CloudNote (EN)",
+  "short_label": "CloudNote",
+  "locale": "en",
+  "synthetic": true,
+  "headline": "The checkout said 'Cancel anytime, free.' The terms say 30% of what's left.",
+  "service": {
+    "name": "CloudNote Pro",
+    "provider": "CloudNote Labs Inc.",
+    "contact": "support@cloudnote.example",
+    "currency": "USD",
+    "plan_label": "12-month commitment · billed monthly"
+  },
+  "screen": {
+    "title": "CloudNote checkout — plan card",
+    "image": "/demo/cloudnote_en_screen.svg",
+    "width": 1000,
+    "height": 1250,
+    "text": "CloudNote\nSign in\nPRO PLAN\nStart your 7-day free trial\nUnlimited notes, synced across every device.\n$4.99 / month\nBilled monthly after your 7-day trial.\n✓ Cancel anytime, free.\n✓ 14-day money-back guarantee\nStart free trial — $0 today\nBy continuing, you agree to the Terms of Service and Privacy Policy.\nCloudNote Labs Inc. · 1 Example Way, Wilmington, DE\nManage or cancel your plan in Account Settings.\nSecure checkout · No card charged today"
+  },
+  "terms": {
+    "title": "CloudNote Terms of Service (v2.4)",
+    "effective": "2027-01-01",
+    "pages": [
+      {
+        "page": 1,
+        "heading": "Cover · Contents",
+        "text": "CLOUDNOTE TERMS OF SERVICE — Version 2.4, effective 1 January 2027\nCloudNote Labs Inc. · 1 Example Way, Wilmington, DE 19801, United States\n\nContents\n1. Acceptance of Terms\n2. Subscription and Billing\n3. Free Trial\n4. Early Termination Fee\n5. Refunds\n6. Limitation of Liability\n7. Termination by CloudNote\n8. Governing Law and Jurisdiction\n9. Privacy\n10. Company Information\n11. Plan-Specific Terms\n\nThis document is 6 pages long. Sections 1–2 begin on page 2; section 3 on page 3; section 4 on page 4; sections 5–7 on page 5; sections 8–11 on page 6."
+      },
+      {
+        "page": 2,
+        "heading": "1. Acceptance · 2. Subscription and Billing",
+        "text": "1. Acceptance of Terms\nBy creating an account or starting a trial, you agree to these Terms. If you do not agree, do not use the service.\n\n2. Subscription and Billing\n2.1 CloudNote Pro is offered on a 12-month commitment. The monthly fee of $4.99 is charged each month for the full commitment term.\n2.2 Your subscription renews automatically for successive 12-month terms unless cancelled at least 30 days before the renewal date."
+      },
+      {
+        "page": 3,
+        "heading": "2. Subscription and Billing (cont.) · 3. Free Trial",
+        "text": "2.3 You authorize CloudNote to charge your payment method on the same day each month.\n\n3. Free Trial\nThe 7-day free trial converts automatically to a paid 12-month commitment on day 8 unless cancelled before the end of day 7. The first monthly charge is taken immediately on conversion."
+      },
+      {
+        "page": 4,
+        "heading": "4. Early Termination Fee · 5. Refunds",
+        "text": "4. Early Termination Fee\n4.1 If you cancel before the end of your 12-month commitment, an early termination fee equal to 30% of the remaining subscription fees for the rest of the commitment term will be charged.\n4.2 The fee is due immediately and may be deducted from any refund.\n\n5. Refunds\n5.1 All fees are payable in advance and are non-refundable except as stated in this section."
+      },
+      {
+        "page": 5,
+        "heading": "5. Refunds (cont.) · 6. Liability · 7. Termination",
+        "text": "5.2 Refunds are issued only for requests made within 7 days of the initial charge; after that, fees are non-refundable.\n\n6. Limitation of Liability\nCloudNote is not liable for any loss of data, lost profits, or any indirect or consequential damages arising from the use of the service, even if CloudNote was advised of the possibility of such damages.\n\n7. Termination by CloudNote\nCloudNote may suspend or terminate your account at any time for any reason without notice or refund."
+      },
+      {
+        "page": 6,
+        "heading": "8. Disputes · 9. Privacy · 10. Company · 11. Plan-Specific Terms",
+        "text": "8. Governing Law and Jurisdiction\nAny dispute shall be brought exclusively in the courts of the State of Delaware, and you waive any right to participate in a class action.\n\n9. Privacy\nWe may share your account and usage data with third-party analytics and advertising partners as described in our Privacy Policy.\n\n10. Company Information\nCloudNote is operated by CloudNote Labs Inc., 1 Example Way, Wilmington, DE 19801, United States. Contact: support@cloudnote.example.\n\n11. Plan-Specific Terms\nCloudNote Business plans are billed annually and may be cancelled for a 10% administration fee.\n† Footnote (print too small to scan): early-termination relief for annual plans renewed after the promotional period is [illegible]."
+      }
+    ]
+  },
+  "extraction": {
+    "note": "Recorded model extraction — the JSON Nemotron 3.5 Super VL returns in live mode, replayed here so the demo runs without an API key. Deliberately includes: K12 (hallucinated quote, dropped by the grounding verifier), C4 (a box off its own text line, hidden as 'Location unverified'), M5 (a compatible pair → NO CONFLICT FOUND), M6 (a real quote about the Business plan → INSUFFICIENT EVIDENCE), and a recorded three-read disagreement on a blurry footnote (K13 → UNVERIFIED — Abstaining).",
+    "claims": [
+      {
+        "id": "C1",
+        "text": "Cancel anytime, free.",
+        "box": [
+          148,
+          508.8,
+          640,
+          552.0
+        ],
+        "topic": "termination",
+        "product_name": "CloudNote Pro",
+        "plan_name": "Pro plan",
+        "price": "$4.99 / month",
+        "applies_to": "New CloudNote Pro subscribers"
+      },
+      {
+        "id": "C2",
+        "text": "7-day free trial",
+        "box": [
+          150,
+          230.4,
+          820,
+          281.6
+        ],
+        "topic": "trial",
+        "product_name": "CloudNote Pro",
+        "plan_name": "Pro plan",
+        "price": "$4.99 / month",
+        "applies_to": "New CloudNote Pro subscribers on the 7-day free trial"
+      },
+      {
+        "id": "C3",
+        "text": "$4.99 / month",
+        "box": [
+          150,
+          361.6,
+          540,
+          425.6
+        ],
+        "topic": "price",
+        "product_name": "CloudNote Pro",
+        "plan_name": "Pro plan",
+        "price": "$4.99 / month",
+        "applies_to": "New CloudNote Pro subscribers"
+      },
+      {
+        "id": "C4",
+        "text": "14-day money-back guarantee",
+        "box": [
+          148,
+          40.0,
+          760,
+          80.0
+        ],
+        "topic": "refund",
+        "product_name": "CloudNote Pro",
+        "plan_name": "Pro plan",
+        "price": "$4.99 / month",
+        "applies_to": "New CloudNote Pro subscribers"
+      }
+    ],
+    "clauses": [
+      {
+        "id": "K1",
+        "ref": "§2.2",
+        "page": 2,
+        "topic": "auto_renewal",
+        "quote": "Your subscription renews automatically for successive 12-month terms unless cancelled at least 30 days before the renewal date.",
+        "box": [
+          80.0,
+          860.0,
+          920.0,
+          973.3
+        ],
+        "applies_to": "CloudNote Pro subscribers on the 12-month commitment",
+        "exceptions": [],
+        "effective_date": "2027-01-01"
+      },
+      {
+        "id": "K2",
+        "ref": "§2.1",
+        "page": 2,
+        "topic": "price",
+        "quote": "CloudNote Pro is offered on a 12-month commitment. The monthly fee of $4.99 is charged each month for the full commitment term.",
+        "box": [
+          80.0,
+          693.4,
+          920.0,
+          806.6
+        ],
+        "applies_to": "CloudNote Pro subscribers on the 12-month commitment",
+        "exceptions": [],
+        "effective_date": "2027-01-01"
+      },
+      {
+        "id": "K3",
+        "ref": "§3",
+        "page": 3,
+        "topic": "trial",
+        "quote": "The 7-day free trial converts automatically to a paid 12-month commitment on day 8 unless cancelled before the end of day 7.",
+        "box": [
+          80.0,
+          790.0,
+          920.0,
+          960.0
+        ],
+        "applies_to": "CloudNote Pro subscribers on the 7-day free trial",
+        "exceptions": [
+          "unless cancelled before the end of day 7"
+        ],
+        "effective_date": "2027-01-01"
+      },
+      {
+        "id": "K4",
+        "ref": "§4.1",
+        "page": 4,
+        "topic": "termination_fee",
+        "quote": "If you cancel before the end of your 12-month commitment, an early termination fee equal to 30% of the remaining subscription fees for the rest of the commitment term will be charged.",
+        "box": [
+          80.0,
+          193.4,
+          920.0,
+          306.6
+        ],
+        "applies_to": "CloudNote Pro subscribers on the 12-month commitment",
+        "exceptions": [],
+        "effective_date": "2027-01-01"
+      },
+      {
+        "id": "K5",
+        "ref": "§5.1",
+        "page": 4,
+        "topic": "refund",
+        "quote": "All fees are payable in advance and are non-refundable except as stated in this section.",
+        "box": [
+          80.0,
+          860.0,
+          920.0,
+          973.3
+        ],
+        "applies_to": "CloudNote Pro subscribers requesting a refund",
+        "exceptions": [],
+        "effective_date": "2027-01-01"
+      },
+      {
+        "id": "K6",
+        "ref": "§5.2",
+        "page": 5,
+        "topic": "refund",
+        "quote": "Refunds are issued only for requests made within 7 days of the initial charge; after that, fees are non-refundable.",
+        "box": [
+          80.0,
+          22.9,
+          920.0,
+          120.0
+        ],
+        "applies_to": "CloudNote Pro subscribers requesting a refund",
+        "exceptions": [],
+        "effective_date": "2027-01-01"
+      },
+      {
+        "id": "K7",
+        "ref": "§6",
+        "page": 5,
+        "topic": "liability",
+        "quote": "CloudNote is not liable for any loss of data, lost profits, or any indirect or consequential damages arising from the use of the service, even if CloudNote was advised of the possibility of such damages.",
+        "box": [
+          80.0,
+          451.4,
+          920.0,
+          548.6
+        ],
+        "applies_to": "CloudNote Pro subscribers",
+        "exceptions": [],
+        "effective_date": "2027-01-01"
+      },
+      {
+        "id": "K8",
+        "ref": "§7",
+        "page": 5,
+        "topic": "termination_by_company",
+        "quote": "CloudNote may suspend or terminate your account at any time for any reason without notice or refund.",
+        "box": [
+          80.0,
+          880.0,
+          920.0,
+          977.1
+        ],
+        "applies_to": "CloudNote Pro subscribers",
+        "exceptions": [],
+        "effective_date": "2027-01-01"
+      },
+      {
+        "id": "K9",
+        "ref": "§8",
+        "page": 6,
+        "topic": "jurisdiction",
+        "quote": "Any dispute shall be brought exclusively in the courts of the State of Delaware, and you waive any right to participate in a class action.",
+        "box": [
+          80.0,
+          96.6,
+          920.0,
+          153.4
+        ],
+        "applies_to": "CloudNote Pro subscribers",
+        "exceptions": [],
+        "effective_date": "2027-01-01"
+      },
+      {
+        "id": "K10",
+        "ref": "§9",
+        "page": 6,
+        "topic": "privacy_third_party",
+        "quote": "We may share your account and usage data with third-party analytics and advertising partners as described in our Privacy Policy.",
+        "box": [
+          80.0,
+          346.6,
+          920.0,
+          403.4
+        ],
+        "applies_to": "CloudNote Pro subscribers",
+        "exceptions": [],
+        "effective_date": "2027-01-01"
+      },
+      {
+        "id": "K11",
+        "ref": "§10",
+        "page": 6,
+        "topic": "business_info",
+        "quote": "CloudNote is operated by CloudNote Labs Inc., 1 Example Way, Wilmington, DE 19801, United States.",
+        "box": [
+          80.0,
+          596.6,
+          920.0,
+          653.4
+        ],
+        "applies_to": "CloudNote Pro subscribers",
+        "exceptions": [],
+        "effective_date": "2027-01-01"
+      },
+      {
+        "id": "K12",
+        "ref": "§12 (candidate)",
+        "page": 6,
+        "topic": "price_change",
+        "quote": "CloudNote may increase the monthly fee to $9.99 at any time without notice.",
+        "box": [
+          80.0,
+          946.0,
+          920.0,
+          984.0
+        ],
+        "applies_to": "CloudNote Pro subscribers",
+        "exceptions": [],
+        "effective_date": "2027-01-01"
+      },
+      {
+        "id": "K14",
+        "ref": "§11",
+        "page": 6,
+        "topic": "other",
+        "quote": "CloudNote Business plans are billed annually and may be cancelled for a 10% administration fee.",
+        "box": [
+          80.0,
+          846.6,
+          920.0,
+          903.4
+        ],
+        "applies_to": "CloudNote Business (annual billing)",
+        "exceptions": [],
+        "effective_date": "2027-01-01"
+      }
+    ],
+    "mismatch_candidates": [
+      {
+        "id": "M1",
+        "claim": "C1",
+        "clause": "K4",
+        "kind": "contradiction",
+        "why": "The checkout promises 'Cancel anytime, free,' but §4.1 charges an early termination fee of 30% of the remaining subscription fees for the rest of the 12-month commitment."
+      },
+      {
+        "id": "M2",
+        "claim": "C4",
+        "clause": "K6",
+        "kind": "contradiction",
+        "why": "The checkout advertises a 14-day money-back guarantee, while §5.2 limits refunds to requests made within 7 days of the initial charge."
+      },
+      {
+        "id": "M3",
+        "claim": "C2",
+        "clause": "K3",
+        "kind": "misleading_omission",
+        "why": "The screen presents a free trial, but §3 converts it automatically into a paid 12-month commitment on day 8 and takes the first monthly charge immediately."
+      },
+      {
+        "id": "M4",
+        "claim": "C3",
+        "clause": "K12",
+        "kind": "contradiction",
+        "why": "The screen states $4.99/month, while the quoted clause suggests a jump to $9.99 without notice."
+      },
+      {
+        "id": "M5",
+        "claim": "C3",
+        "clause": "K2",
+        "kind": "compatible",
+        "why": "The checkout price of $4.99 per month is the same $4.99 §2.1 charges each month for the commitment term, so this pair is marked compatible."
+      },
+      {
+        "id": "M6",
+        "claim": "C1",
+        "clause": "K14",
+        "kind": "contradiction",
+        "why": "The model paired 'Cancel anytime, free.' from the Pro checkout with §11, which charges a 10% administration fee — but §11 is about CloudNote Business, not the Pro plan on the screen."
+      }
+    ]
+  },
+  "contract": {
+    "monthly_fee": 4.99,
+    "currency": "USD",
+    "contract_months": 12,
+    "penalty_rate": 0.3,
+    "withdrawal_window_days": 14,
+    "elapsed_days": 3,
+    "basis": {
+      "penalty_clause": "K4",
+      "penalty_ref": "§4.1",
+      "penalty_quote": "If you cancel before the end of your 12-month commitment, an early termination fee equal to 30% of the remaining subscription fees for the rest of the commitment term will be charged.",
+      "withdrawal_ref": "Checkout promise: '14-day money-back guarantee'"
+    }
+  },
+  "triple_read": {
+    "note": "Recorded 3 independent reads of the blurry §11 footnote. Each read guessed a different verb for the illegible word, so consensus abstains instead of quoting it.",
+    "clauses": [
+      [
+        {
+          "id": "K13",
+          "ref": "§11 † footnote",
+          "page": 6,
+          "topic": "termination_fee",
+          "quote": "Early-termination relief may be granted for annual plans renewed after the promotional period.",
+          "applies_to": "CloudNote Pro",
+          "exceptions": [],
+          "effective_date": "2027-01-01"
+        }
+      ],
+      [
+        {
+          "id": "K13",
+          "ref": "§11 † footnote",
+          "page": 6,
+          "topic": "termination_fee",
+          "quote": "Early-termination relief is waived for annual plans renewed after the promotional period.",
+          "applies_to": "CloudNote Pro",
+          "exceptions": [],
+          "effective_date": "2027-01-01"
+        }
+      ],
+      [
+        {
+          "id": "K13",
+          "ref": "§11 † footnote",
+          "page": 6,
+          "topic": "termination_fee",
+          "quote": "Early-termination relief must be requested for annual plans renewed after the promotional period.",
+          "applies_to": "CloudNote Pro",
+          "exceptions": [],
+          "effective_date": "2027-01-01"
+        }
+      ]
+    ]
+  },
+  "jurisdiction": "US"
+}

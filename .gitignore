@@ -1,0 +1,46 @@
+# secrets
+.env
+.env.*
+!.env.example
+.envrc
+*.key
+*.pem
+*.p12
+*.cer
+*.jks
+secrets/
+credentials*.json
+
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+.venv/
+venv/
+
+# build / cache
+dist/
+build/
+.cache/
+*.sqlite
+
+# tooling / os
+.DS_Store
+Thumbs.db
+*.log
+node_modules/
+.vscode/
+.idea/
+
+# local scratch
+scratch/
+tmp/
+samples/bench-predictions*.json
+
+# cloudflare / wrangler local files
+.dev.vars
+.dev.vars.*
+wrangler.toml
+.wrangler/

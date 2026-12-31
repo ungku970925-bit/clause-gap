@@ -1,0 +1,271 @@
+{
+  "retrieved_at": "2026-12-31",
+  "default_jurisdiction": "US",
+  "jurisdictions": {
+    "US": {
+      "jurisdiction": "US",
+      "jurisdiction_label": "US · FTC",
+      "as_of": "2026-12-31",
+      "retrieved_at": "2026-12-31",
+      "source": "Verified primary-source text: U.S. Code (law.cornell.edu LII), eCFR, Federal Register, 8th Circuit opinion — checked 2026-12-31",
+      "snapshot_source": "snapshot:official US sources",
+      "note": "US federal law only, as of 2026-12-31. The 2024 Click-to-Cancel rule is VACATED and is never shown as a duty. For online subscriptions the operative sources are FTC Act §5 (15 U.S.C. §45(a)(1)) and ROSCA §4 (15 U.S.C. §8403), enforced under ROSCA §5 (15 U.S.C. §8404). 16 CFR Part 425 (restored 2026-02-12) covers prenotification plans only.",
+      "law_status_badges": [
+        {
+          "id": "CFR425_RESTORED",
+          "text": "16 CFR Part 425 restored (2026-02-12) — prenotification plans only",
+          "status": "in_force",
+          "note": "Restored pre-2024 text; applies only to prenotification negative option plans (e.g. product-of-the-month clubs), not ordinary auto-renewing online subscriptions."
+        },
+        {
+          "id": "CTC_2024_VACATED",
+          "text": "2024 Click-to-Cancel rule: VACATED (8th Cir. 2025-07-08)",
+          "status": "vacated",
+          "note": "Custom Commc'ns, Inc. v. FTC, 142 F.4th 1060 (8th Cir. 2025-07-08) vacated the 2024 amendments to 16 CFR Part 425. Never cite it as a current duty."
+        },
+        {
+          "id": "ANPRM_2026",
+          "text": "ANPRM 91 FR 12318 (no final rule yet)",
+          "status": "pending",
+          "note": "FTC published an Advance Notice of Proposed Rulemaking on 2026-03-13 (comments closed 2026-04-13); no NPRM or new final rule as of 2026-12-31."
+        }
+      ],
+      "entries": {
+        "US_FTC_ACT_5A1": {
+          "law": "Federal Trade Commission Act",
+          "short": "FTC Act",
+          "article": "§5(a)(1) — 15 U.S.C. §45(a)(1)",
+          "citation": "15 U.S.C. § 45(a)(1)",
+          "title": "Unfair methods of competition and unfair or deceptive acts or practices declared unlawful",
+          "quote": "Unfair methods of competition in or affecting commerce, and unfair or deceptive acts or practices in or affecting commerce, are hereby declared unlawful.",
+          "source_text": "Unfair methods of competition in or affecting commerce, and unfair or deceptive acts or practices in or affecting commerce, are hereby declared unlawful.",
+          "status": "in_force (statute; uncodified changes from later sessions not checked)",
+          "enforcement": "in_force (statute; uncodified changes from later sessions not checked)",
+          "source_url": "https://www.law.cornell.edu/uscode/text/15/45",
+          "source_type": "U.S. Code (LII mirror of office text)",
+          "checked_on": "2026-12-31",
+          "verified": true,
+          "notes": "General deception/unfairness authority. FTC press release of 2025-09-25 states Amazon was charged with 'violating the FTC Act and the Restore Online Shoppers' Confidence Act (ROSCA)'."
+        },
+        "US_ROSCA_4": {
+          "law": "Restore Online Shoppers' Confidence Act (ROSCA)",
+          "short": "ROSCA",
+          "article": "§4 — 15 U.S.C. §8403",
+          "citation": "15 U.S.C. § 8403",
+          "title": "Negative option marketing on the Internet",
+          "quote": "It shall be unlawful for any person to charge or attempt to charge any consumer for any goods or services sold in a transaction effected on the Internet through a negative option feature (as defined in the Federal Trade Commission's Telemarketing Sales Rule in part 310 of title 16, Code of Federal Regulations), unless the person—",
+          "source_text": "It shall be unlawful for any person to charge or attempt to charge any consumer for any goods or services sold in a transaction effected on the Internet through a negative option feature (as defined in the Federal Trade Commission's Telemarketing Sales Rule in part 310 of title 16, Code of Federal Regulations), unless the person— (1) provides text that clearly and conspicuously discloses all material terms of the transaction before obtaining the consumer's billing information; (2) obtains a consumer's express informed consent before charging the consumer's credit card, debit card, bank account, or other financial account for products or services through such transaction; and (3) provides simple mechanisms for a consumer to stop recurring charges from being placed on the consumer's credit card, debit card, bank account, or other financial account.",
+          "status": "in_force (statute)",
+          "enforcement": "in_force (statute)",
+          "source_url": "https://www.law.cornell.edu/uscode/text/15/8403",
+          "source_type": "U.S. Code (LII)",
+          "checked_on": "2026-12-31",
+          "verified": true,
+          "quote_prongs": [
+            "(1) provides text that clearly and conspicuously discloses all material terms of the transaction before obtaining the consumer's billing information;",
+            "(2) obtains a consumer's express informed consent before charging the consumer's credit card, debit card, bank account, or other financial account for products or services through such transaction; and",
+            "(3) provides simple mechanisms for a consumer to stop recurring charges from being placed on the consumer's credit card, debit card, bank account, or other financial account."
+          ],
+          "notes": "This is the operative US online-subscription provision (NOT § 8402, which covers post-transaction third-party sellers and data-pass). Prong (3) is the 'easy cancellation' hook; prong (1) is the disclosure hook; prong (2) is express informed consent."
+        },
+        "US_ROSCA_5": {
+          "law": "Restore Online Shoppers' Confidence Act (ROSCA)",
+          "short": "ROSCA",
+          "article": "§5 — 15 U.S.C. §8404",
+          "citation": "15 U.S.C. § 8404",
+          "title": "Enforcement by Federal Trade Commission",
+          "quote": "Violation of this chapter or any regulation prescribed under this chapter shall be treated as a violation of a rule under section 18 of the Federal Trade Commission Act (15 U.S.C. 57a) regarding unfair or deceptive acts or practices.",
+          "source_text": "Violation of this chapter or any regulation prescribed under this chapter shall be treated as a violation of a rule under section 18 of the Federal Trade Commission Act (15 U.S.C. 57a) regarding unfair or deceptive acts or practices.",
+          "status": "in_force (statute)",
+          "enforcement": "in_force (statute)",
+          "source_url": "https://www.law.cornell.edu/uscode/text/15/8404",
+          "source_type": "U.S. Code (LII)",
+          "checked_on": "2026-12-31",
+          "verified": true,
+          "notes": "Violations are treated as violations of an FTC rule under § 18 -> civil penalties available (that is how the $1 billion civil penalty against Amazon was obtained under ROSCA)."
+        },
+        "US_ROSCA_SCOPE": {
+          "law": "Restore Online Shoppers' Confidence Act (ROSCA)",
+          "short": "ROSCA",
+          "article": "§§2–6 — 15 U.S.C. §§8401–8405",
+          "citation": "15 U.S.C. §§ 8401-8405",
+          "title": "Findings; declaration of policy; prohibitions; enforcement; state AGs",
+          "quote": "This Act [enacting this chapter] may be cited as the 'Restore Online Shoppers' Confidence Act'.",
+          "source_text": "This Act [enacting this chapter] may be cited as the 'Restore Online Shoppers' Confidence Act'.",
+          "status": "in_force (statute)",
+          "enforcement": "in_force (statute)",
+          "source_url": "https://www.law.cornell.edu/uscode/text/15/8401",
+          "source_type": "U.S. Code (LII)",
+          "checked_on": "2026-12-31",
+          "verified": true,
+          "notes": "Structure: § 8401 findings; § 8402 post-transaction third-party seller disclosures and data-pass ban; § 8403 negative option marketing; § 8404 FTC enforcement; § 8405 state attorneys general. When citing ROSCA for a subscription gap, cite § 8403 (§ 4)."
+        },
+        "US_CFR_425_CURRENT": {
+          "law": "Federal Trade Commission — Negative Option Rule (16 CFR Part 425)",
+          "short": "16 CFR 425",
+          "article": "16 CFR §425.1 (91 FR 6509, 2026-02-12)",
+          "citation": "16 CFR Part 425; 91 FR 6509 (Feb. 12, 2026)",
+          "title": "Use of Prenotification Negative Option Plans",
+          "quote": "In connection with the sale, offering for sale, or distribution of goods and merchandise in or affecting commerce, as “commerce” is defined in the Federal Trade Commission Act, it is an unfair or deceptive act or practice, for a seller in connection with the use of any negative option plan to fail to comply with the following requirements:",
+          "source_text": "In connection with the sale, offering for sale, or distribution of goods and merchandise in or affecting commerce, as “commerce” is defined in the Federal Trade Commission Act, it is an unfair or deceptive act or practice, for a seller in connection with the use of any negative option plan to fail to comply with the following requirements: Negative option plan refers to a contractual plan or arrangement under which a seller periodically sends to subscribers an announcement which identifies merchandise (other than annual supplements to previously acquired merchandise) it proposes to send to subscribers to such plan, and the subscribers thereafter receive and are billed for the merchandise identified in each such announcement, unless by a date or within a time specified by the seller with respect to each such announcement the subscribers, in conformity with the provisions of such plan, instruct the seller not to send the identified merchandise.",
+          "status": "in_force — restored pre-2024 rule text; applies ONLY to prenotification negative option plans (e.g. product-of-the-month clubs), NOT to ordinary auto-renewing online subscriptions",
+          "enforcement": "in_force — restored pre-2024 rule text; applies ONLY to prenotification negative option plans (e.g. product-of-the-month clubs), NOT to ordinary auto-renewing online subscriptions",
+          "source_url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-D/part-425",
+          "source_type": "eCFR current text (Source: 91 FR 6509, Feb. 12, 2026)",
+          "checked_on": "2026-12-31",
+          "verified": true,
+          "quote_scope": "Negative option plan refers to a contractual plan or arrangement under which a seller periodically sends to subscribers an announcement which identifies merchandise (other than annual supplements to previously acquired merchandise) it proposes to send to subscribers to such plan, and the subscribers thereafter receive and are billed for the merchandise identified in each such announcement, unless by a date or within a time specified by the seller with respect to each such announcement the subscribers, in conformity with the provisions of such plan, instruct the seller not to send the identified merchandise.",
+          "notes": "Current title reverted from 'Rule Concerning Recurring Subscriptions and Other Negative Option Programs' to 'Use of Prenotification Negative Option Plans' (see 91 FR 6507, 2026-02-12). Do not describe this rule as a click-to-cancel rule."
+        },
+        "US_CFR_425_2024_VACATED": {
+          "law": "FTC Negative Option Rule amendments of 2024 ('Click-to-Cancel')",
+          "short": "16 CFR 425 (2024)",
+          "article": "16 CFR Part 425 (2024 amendments — vacated)",
+          "citation": "89 FR 90476 (Nov. 15, 2024); vacated by Custom Commc'ns, Inc. v. FTC, 142 F.4th 1060 (8th Cir. July 8, 2025)",
+          "title": "Rule Concerning Recurring Subscriptions and Other Negative Option Programs (vacated)",
+          "quote": "Concluding that the Commission failed to follow procedural requirements under § 22 of the Federal Trade Commission Act (“FTC Act”), 15 U.S.C. § 57b-3(b)(1), we grant the petitions for review and vacate the Rule.",
+          "source_text": "Concluding that the Commission failed to follow procedural requirements under § 22 of the Federal Trade Commission Act (“FTC Act”), 15 U.S.C. § 57b-3(b)(1), we grant the petitions for review and vacate the Rule.",
+          "status": "VACATED — not in force. Vacatur of the entire Rule (severability clause did not save it).",
+          "enforcement": "VACATED — not in force. Vacatur of the entire Rule (severability clause did not save it).",
+          "source_url": "https://ecf.ca8.uscourts.gov/opndir/25/07/243137P.pdf",
+          "source_type": "8th Circuit opinion PDF (slip op.)",
+          "checked_on": "2026-12-31",
+          "verified": true,
+          "notes": "Grounds: failure to issue the preliminary regulatory analysis required by FTC Act § 22. The Eighth Circuit did not endorse negative-option abuses; enforcement under ROSCA/§ 5 continues."
+        },
+        "US_CFR_425_RESTORE_2026": {
+          "law": "FTC final rule conforming rules to court decisions",
+          "short": "91 FR 6507",
+          "article": "16 CFR Part 425 — 91 FR 6507 (2026-02-12)",
+          "citation": "91 FR 6507 (Feb. 12, 2026), effective 2026-02-12",
+          "title": "Revision of the Negative Option Rule, Withdrawal of the CARS Rule, Removal of the Non-Compete Rule To Conform These Rules to Federal Court Decisions",
+          "quote": "In light of the Eighth Circuit's vacatur, this final rule revises the Negative Option Rule to restore it in the form it existed before the 2024 Rule became effective.",
+          "source_text": "In light of the Eighth Circuit's vacatur, this final rule revises the Negative Option Rule to restore it in the form it existed before the 2024 Rule became effective.",
+          "status": "in_force (final rule, effective 2026-02-12)",
+          "enforcement": "in_force (final rule, effective 2026-02-12)",
+          "source_url": "https://www.federalregister.gov/documents/2026/02/12/2026-02866/revision-of-the-negative-option-rule-withdrawal-of-the-cars-rule-removal-of-the-non-compete-rule-to",
+          "source_type": "Federal Register",
+          "checked_on": "2026-12-31",
+          "verified": true
+        },
+        "US_CFR_425_ANPRM_2026": {
+          "law": "FTC Negative Option Rule — Advance Notice of Proposed Rulemaking",
+          "short": "91 FR 12318",
+          "article": "16 CFR Part 425 — 91 FR 12318 (2026-03-13)",
+          "citation": "91 FR 12318 (Mar. 13, 2026); RIN 3084-AB54; docket FTC-2026-0265",
+          "title": "Rule Concerning the Use of Prenotification Negative Option Plans — ANPRM",
+          "quote": "The Federal Trade Commission (“FTC” or “Commission”) seeks public comment on the need for amendments to the Commission's “Rule Concerning the Use of Prenotification Negative Option Plans” (i.e., “Negative Option Rule” or “Rule”) to help consumers avoid recurring payments for products and services they did not intend to order and to allow them to cancel such payments without unwarranted obstacles.",
+          "source_text": "The Federal Trade Commission (“FTC” or “Commission”) seeks public comment on the need for amendments to the Commission's “Rule Concerning the Use of Prenotification Negative Option Plans” (i.e., “Negative Option Rule” or “Rule”) to help consumers avoid recurring payments for products and services they did not intend to order and to allow them to cancel such payments without unwarranted obstacles.",
+          "status": "PENDING — ANPRM only. No NPRM, no new final rule as of 2026-12-31. FTC Unified Agenda (RIN 3084-AB84, 2025 agenda) lists the rulemaking at prerule stage (the ANPRM carries RIN 3084-AB54); FTC rule page (2026-12-31) still shows the ANPRM as the latest notice.",
+          "enforcement": "PENDING — ANPRM only. No NPRM, no new final rule as of 2026-12-31. FTC Unified Agenda (RIN 3084-AB84, 2025 agenda) lists the rulemaking at prerule stage (the ANPRM carries RIN 3084-AB54); FTC rule page (2026-12-31) still shows the ANPRM as the latest notice.",
+          "source_url": "https://www.federalregister.gov/documents/2026/03/13/2026-04952/rule-concerning-the-use-of-prenotification-negative-option-plans",
+          "source_type": "Federal Register + FTC press release (2026-03-11)",
+          "checked_on": "2026-12-31",
+          "verified": true
+        }
+      }
+    },
+    "KR": {
+      "jurisdiction": "KR",
+      "jurisdiction_label": "KR",
+      "as_of": "2026-12-31",
+      "retrieved_at": "2026-12-31",
+      "source": "National Law Information Center (law.go.kr) — excerpts retrieved 2026-12-31 (KST)",
+      "snapshot_source": "snapshot:law.go.kr",
+      "note": "Snapshot of Korean statutory text used for offline verification. In live mode Tavily re-checks each quote against fresh search results; if it fails there, the statute card shows Unverified.",
+      "law_status_badges": [],
+      "entries": {
+        "ECOM_17_1": {
+          "law": "전자상거래 등에서의 소비자보호에 관한 법률",
+          "short": "전자상거래법",
+          "article": "제17조 제1항",
+          "enforcement": "시행 2026. 7. 21. (법률 제21312호)",
+          "source_url": "https://law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1022341869",
+          "quote": "통신판매업자와 재화등의 구매에 관한 계약을 체결한 소비자는 다음 각 호의 기간(거래당사자가 다음 각 호의 기간보다 긴 기간으로 약정한 경우에는 그 기간을 말한다) 이내에 해당 계약에 관한 청약철회등을 할 수 있다.",
+          "source_text": "제17조(청약철회등) ① 통신판매업자와 재화등의 구매에 관한 계약을 체결한 소비자는 다음 각 호의 기간(거래당사자가 다음 각 호의 기간보다 긴 기간으로 약정한 경우에는 그 기간을 말한다) 이내에 해당 계약에 관한 청약철회등을 할 수 있다. <개정 2016. 3. 29.> 1. 제13조제2항에 따른 계약내용에 관한 서면을 받은 날부터 7일. 다만, 그 서면을 받은 때보다 재화등의 공급이 늦게 이루어진 경우에는 재화등을 공급받거나 재화등의 공급이 시작된 날부터 7일 2. 제13조제2항에 따른 계약내용에 관한 서면을 받지 아니한 경우, 통신판매업자의 주소 등이 적혀 있지 아니한 서면을 받은 경우 또는 통신판매업자의 주소 변경 등의 사유로 제1호의 기간에 청약철회등을 할 수 없는 경우에는 통신판매업자의 주소를 안 날 또는 알 수 있었던 날부터 7일 3. 제21조제1항제1호 또는 제2호의 청약철회등에 대한 방해 행위가 있는 경우에는 그 방해 행위가 종료한 날부터 7일"
+        },
+        "ECOM_18_9": {
+          "law": "전자상거래 등에서의 소비자보호에 관한 법률",
+          "short": "전자상거래법",
+          "article": "제18조 제9항",
+          "enforcement": "시행 2026. 7. 21. (법률 제21312호)",
+          "source_url": "https://law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1022341869",
+          "quote": "제17조제1항에 따른 청약철회등의 경우 공급받은 재화등의 반환에 필요한 비용은 소비자가 부담하며, 통신판매업자는 소비자에게 청약철회등을 이유로 위약금이나 손해배상을 청구할 수 없다.",
+          "source_text": "제18조(청약철회등의 효과) ⑧ 제1항의 경우 통신판매업자는 이미 재화등이 일부 사용되거나 일부 소비된 경우에는 그 재화등의 일부 사용 또는 일부 소비에 의하여 소비자가 얻은 이익 또는 그 재화등의 공급에 든 비용에 상당하는 금액으로서 대통령령으로 정하는 범위의 금액을 소비자에게 청구할 수 있다. ⑨ 제17조제1항에 따른 청약철회등의 경우 공급받은 재화등의 반환에 필요한 비용은 소비자가 부담하며, 통신판매업자는 소비자에게 청약철회등을 이유로 위약금이나 손해배상을 청구할 수 없다. ⑩ 제17조제3항에 따른 청약철회등의 경우 재화등의 반환에 필요한 비용은 통신판매업자가 부담한다."
+        },
+        "ECOM_13_6": {
+          "law": "전자상거래 등에서의 소비자보호에 관한 법률",
+          "short": "전자상거래법",
+          "article": "제13조 제6항",
+          "enforcement": "시행 2026. 7. 21. (법률 제21312호)",
+          "source_url": "https://law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1027062829",
+          "quote": "통신판매업자는 재화등의 정기결제 대금이 증액되거나 재화등이 무상으로 공급된 후 유료 정기결제로 전환되는 경우에는 그 증액 또는 전환이 이루어지기 전 대통령령으로 정하는 기간 내에 그 증액 또는 전환의 일시, 변동 전후의 가격 및 결제방법에 대하여 소비자의 동의를 받고, 증액 또는 전환을 취소하거나 해지하기 위한 조건ㆍ방법과 그 효과를 소비자에게 고지하여야 한다.",
+          "source_text": "제13조(신원 및 거래조건에 대한 정보의 제공) ⑤ 통신판매업자는 제2항에 따라 소비자에게 표시ㆍ광고하거나 고지한 거래조건을 신의를 지켜 성실하게 이행하여야 한다. ⑥ 통신판매업자는 재화등의 정기결제 대금이 증액되거나 재화등이 무상으로 공급된 후 유료 정기결제로 전환되는 경우에는 그 증액 또는 전환이 이루어지기 전 대통령령으로 정하는 기간 내에 그 증액 또는 전환의 일시, 변동 전후의 가격 및 결제방법에 대하여 소비자의 동의를 받고, 증액 또는 전환을 취소하거나 해지하기 위한 조건ㆍ방법과 그 효과를 소비자에게 고지하여야 한다. <신설 2024. 2. 13.>"
+        },
+        "ECOM_13_1": {
+          "law": "전자상거래 등에서의 소비자보호에 관한 법률",
+          "short": "전자상거래법",
+          "article": "제13조 제1항",
+          "enforcement": "시행 2026. 7. 21. (법률 제21312호)",
+          "source_url": "https://law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1027062829",
+          "quote": "통신판매업자가 재화등의 거래에 관한 청약을 받을 목적으로 표시ㆍ광고를 할 때에는 그 표시ㆍ광고에 다음 각 호의 사항을 포함하여야 한다.",
+          "source_text": "제13조(신원 및 거래조건에 대한 정보의 제공) ① 통신판매업자가 재화등의 거래에 관한 청약을 받을 목적으로 표시ㆍ광고를 할 때에는 그 표시ㆍ광고에 다음 각 호의 사항을 포함하여야 한다. <개정 2016. 3. 29.> 1. 상호 및 대표자 성명 2. 주소ㆍ전화번호ㆍ전자우편주소 3. 제12조에 따라 공정거래위원회 또는 특별자치시장ㆍ특별자치도지사ㆍ시장ㆍ군수ㆍ구청장에게 한 신고의 신고번호와 그 신고를 받은 기관의 이름 등 신고를 확인할 수 있는 사항"
+        },
+        "TERMS_7_1": {
+          "law": "약관의 규제에 관한 법률",
+          "short": "약관법",
+          "article": "제7조 제1호",
+          "enforcement": "시행 2024. 8. 7. (법률 제20239호)",
+          "source_url": "https://law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1025032399",
+          "quote": "사업자, 이행 보조자 또는 피고용자의 고의 또는 중대한 과실로 인한 법률상의 책임을 배제하는 조항",
+          "source_text": "제7조(면책조항의 금지) 계약 당사자의 책임에 관하여 정하고 있는 약관의 내용 중 다음 각 호의 어느 하나에 해당하는 내용을 정하고 있는 조항은 무효로 한다. 1. 사업자, 이행 보조자 또는 피고용자의 고의 또는 중대한 과실로 인한 법률상의 책임을 배제하는 조항 2. 상당한 이유 없이 사업자의 손해배상 범위를 제한하거나 사업자가 부담하여야 할 위험을 고객에게 떠넘기는 조항 3. 상당한 이유 없이 사업자의 담보책임을 배제 또는 제한하거나 그 담보책임에 따르는 고객의 권리행사의 요건을 가중하는 조항"
+        },
+        "TERMS_8": {
+          "law": "약관의 규제에 관한 법률",
+          "short": "약관법",
+          "article": "제8조",
+          "enforcement": "시행 2024. 8. 7. (법률 제20239호)",
+          "source_url": "https://law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1000526556",
+          "quote": "고객에게 부당하게 과중한 지연 손해금 등의 손해배상 의무를 부담시키는 약관 조항은 무효로 한다.",
+          "source_text": "제7조(면책조항의 금지) 계약 당사자의 책임에 관하여 정하고 있는 약관의 내용 중 다음 각 호의 어느 하나에 해당하는 내용을 정하고 있는 조항은 무효로 한다. 1. 사업자, 이행 보조자 또는 피고용자의 고의 또는 중대한 과실로 인한 법률상의 책임을 배제하는 조항 2. 상당한 이유 없이 사업자의 손해배상 범위를 제한하거나 사업자가 부담하여야 할 위험을 고객에게 떠넘기는 조항 3. 상당한 이유 없이 사업자의 담보책임을 배제 또는 제한하거나 그 담보책임에 따르는 고객의 권리행사의 요건을 가중하는 조항 4. 상당한 이유 없이 계약목적물에 관하여 견본이 제시되거나 품질ㆍ성능 등에 관한 표시가 있는 경우 그 보장된 내용에 대한 책임을 배제 또는 제한하는 조항 제8조(손해배상액의 예정) 고객에게 부당하게 과중한 지연 손해금 등의 손해배상 의무를 부담시키는 약관 조항은 무효로 한다."
+        },
+        "TERMS_9_1": {
+          "law": "약관의 규제에 관한 법률",
+          "short": "약관법",
+          "article": "제9조 제1호",
+          "enforcement": "시행 2024. 8. 7. (법률 제20239호)",
+          "source_url": "https://law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1025032399",
+          "quote": "법률에 따른 고객의 해제권 또는 해지권을 배제하거나 그 행사를 제한하는 조항",
+          "source_text": "제9조(계약의 해제ㆍ해지) 계약의 해제ㆍ해지에 관하여 정하고 있는 약관의 내용 중 다음 각 호의 어느 하나에 해당되는 내용을 정하고 있는 조항은 무효로 한다. 1. 법률에 따른 고객의 해제권 또는 해지권을 배제하거나 그 행사를 제한하는 조항 2. 사업자에게 법률에서 규정하고 있지 아니하는 해제권 또는 해지권을 부여하여 고객에게 부당하게 불이익을 줄 우려가 있는 조항 3. 법률에 따른 사업자의 해제권 또는 해지권의 행사 요건을 완화하여 고객에게 부당하게 불이익을 줄 우려가 있는 조항 4. 계약의 해제 또는 해지로 인한 원상회복의무를 상당한 이유 없이 고객에게 과중하게 부담시키거나 고객의 원상회복 청구권을 부당하게 포기하도록 하는 조항 5. 계약의 해제 또는 해지로 인한 사업자의 원상회복의무나 손해배상의무를 부당하게 경감하는 조항 6. 계속적인 채권관계의 발생을 목적으로 하는 계약에서 그 존속기간을 부당하게 단기 또는 장기로 하거나 묵시적인 기간의 연장 또는 갱신이 가능하도록 정하여 고객에게 부당하게 불이익을 줄 우려가 있는 조항"
+        },
+        "TERMS_9_4": {
+          "law": "약관의 규제에 관한 법률",
+          "short": "약관법",
+          "article": "제9조 제4호",
+          "enforcement": "시행 2024. 8. 7. (법률 제20239호)",
+          "source_url": "https://law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1025032399",
+          "quote": "계약의 해제 또는 해지로 인한 원상회복의무를 상당한 이유 없이 고객에게 과중하게 부담시키거나 고객의 원상회복 청구권을 부당하게 포기하도록 하는 조항",
+          "source_text": "제9조(계약의 해제ㆍ해지) 계약의 해제ㆍ해지에 관하여 정하고 있는 약관의 내용 중 다음 각 호의 어느 하나에 해당되는 내용을 정하고 있는 조항은 무효로 한다. 1. 법률에 따른 고객의 해제권 또는 해지권을 배제하거나 그 행사를 제한하는 조항 2. 사업자에게 법률에서 규정하고 있지 아니하는 해제권 또는 해지권을 부여하여 고객에게 부당하게 불이익을 줄 우려가 있는 조항 3. 법률에 따른 사업자의 해제권 또는 해지권의 행사 요건을 완화하여 고객에게 부당하게 불이익을 줄 우려가 있는 조항 4. 계약의 해제 또는 해지로 인한 원상회복의무를 상당한 이유 없이 고객에게 과중하게 부담시키거나 고객의 원상회복 청구권을 부당하게 포기하도록 하는 조항 5. 계약의 해제 또는 해지로 인한 사업자의 원상회복의무나 손해배상의무를 부당하게 경감하는 조항 6. 계속적인 채권관계의 발생을 목적으로 하는 계약에서 그 존속기간을 부당하게 단기 또는 장기로 하거나 묵시적인 기간의 연장 또는 갱신이 가능하도록 정하여 고객에게 부당하게 불이익을 줄 우려가 있는 조항"
+        },
+        "TERMS_14_1": {
+          "law": "약관의 규제에 관한 법률",
+          "short": "약관법",
+          "article": "제14조 제1호",
+          "enforcement": "시행 2024. 8. 7. (법률 제20239호)",
+          "source_url": "https://law.go.kr/LSW/lsInfoR.do?efYd=20240807&lsiSeq=260021",
+          "quote": "고객에게 부당하게 불리한 소송 제기 금지 조항 또는 재판관할의 합의 조항",
+          "source_text": "제14조(소송 제기의 금지 등) 소송 제기 등과 관련된 약관의 내용 중 다음 각 호의 어느 하나에 해당하는 조항은 무효로 한다. 1. 고객에게 부당하게 불리한 소송 제기 금지 조항 또는 재판관할의 합의 조항 2. 상당한 이유 없이 고객에게 입증책임을 부담시키는 약관 조항"
+        },
+        "PIPA_28_8": {
+          "law": "개인정보 보호법",
+          "short": "개인정보 보호법",
+          "article": "제28조의8 제1항",
+          "enforcement": "시행 2026. 9. 11. (법률 제21445호)",
+          "source_url": "https://law.go.kr/LSW/lsLinkCommonInfo.do?chrClsCd=010202&lsJoLnkSeq=1034293459",
+          "quote": "개인정보처리자는 개인정보를 국외로 제공(조회되는 경우를 포함한다)ㆍ처리위탁ㆍ보관(이하 이 절에서 “이전”이라 한다)하여서는 아니 된다. 다만, 다음 각 호의 어느 하나에 해당하는 경우에는 개인정보를 국외로 이전할 수 있다.",
+          "source_text": "제28조의8(개인정보의 국외 이전) ① 개인정보처리자는 개인정보를 국외로 제공(조회되는 경우를 포함한다)ㆍ처리위탁ㆍ보관(이하 이 절에서 “이전”이라 한다)하여서는 아니 된다. 다만, 다음 각 호의 어느 하나에 해당하는 경우에는 개인정보를 국외로 이전할 수 있다. 1. 정보주체로부터 국외 이전에 관한 별도의 동의를 받은 경우 2. 법률, 대한민국을 당사자로 하는 조약 또는 그 밖의 국제협정에 개인정보의 국외 이전에 관한 특별한 규정이 있는 경우 ② 개인정보처리자는 제1항제1호에 따른 동의를 받을 때에는 미리 다음 각 호의 사항을 정보주체에게 알려야 한다. 1. 이전되는 개인정보 항목 2. 개인정보가 이전되는 국가, 시기 및 방법 3. 개인정보를 이전받는 자의 성명(법인인 경우에는 그 명칭과 연락처를 말한다) 4. 개인정보를 이전받는 자의 개인정보 이용목적 및 보유ㆍ이용 기간 5. 개인정보의 이전을 거부하는 방법, 절차 및 거부의 효과"
+        }
+      }
+    }
+  }
+}

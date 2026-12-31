@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clause Gap — You clicked Agree. Here's what you actually agreed to.</title>
+  <meta name="description" content="Clause Gap reads the checkout screen that got you to click and the terms you actually signed — and shows what they promised, what the clause says, and what cancelling costs.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%237c8cff'/%3E%3Cpath d='M8 10h9M8 16h16M15 22h9' stroke='%23070b14' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="disclaimer-bar" role="note">
+    <span class="disc-dot"></span>
+    <strong>Not legal advice.</strong> Informational audit only. Demo documents are synthetic.
+  </div>
+
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Clause Gap home">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+        <rect width="32" height="32" rx="9" fill="currentColor"/>
+        <path d="M8 10h9M8 16h16M15 22h9" stroke="#070b14" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+      <span class="brand-name">Clause<span>Gap</span></span>
+      <span class="brand-sub">Read the gap.</span>
+    </a>
+    <nav class="topnav" aria-label="Sections">
+      <a href="#scan">Scan</a>
+      <a href="#contradictions">Promise vs. Print</a>
+      <a href="#gaps" data-tab="gaps">Missing clauses</a>
+      <a href="#exit" data-tab="exit">Exit cost</a>
+    </nav>
+    <div id="status-pill" class="status-pill" title="Server and model status">
+      <span class="status-dot"></span><span id="status-text">Connecting…</span>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <p class="eyebrow">Promise vs. Print · Consumer terms audit</p>
+      <h1>You clicked <span class="hero-hl">Agree.</span><br>Here's what you actually agreed to.</h1>
+      <p class="lede">
+        Everyone clicks “Agree”. Nobody reads the terms. <strong>Clause Gap</strong> reads both — the checkout screen
+        that got you to click, and the clause you actually signed — then shows where they contradict, what's missing,
+        and exactly what cancelling will cost. And when the evidence does not connect, it says so instead of guessing.
+      </p>
+      <div class="hero-chips" aria-label="How it works">
+        <span class="hero-chip"><i class="chip-ico">◉</i> Vision: NVIDIA Nemotron 3.5 Super VL on Nebius Token Factory</span>
+        <span class="hero-chip"><i class="chip-ico">✓</i> Every quote checked in code · 3 reads must agree or it abstains</span>
+        <span class="hero-chip"><i class="chip-ico">∑</i> Loss math computed in Python</span>
+      </div>
+      <p class="hero-states" aria-label="Evidence states">
+        Evidence status, not confidence:
+        <span class="state-key st-confirmed">CONFIRMED CONFLICT</span>
+        <span class="state-key st-possible">POSSIBLE CONFLICT</span>
+        <span class="state-key st-noconflict">NO CONFLICT FOUND</span>
+        <span class="state-key st-insufficient">INSUFFICIENT EVIDENCE</span>
+      </p>
+    </section>
+
+    <section id="scan" class="panel scan-panel">
+      <div class="scan-head">
+        <div>
+          <h2 class="scan-title">Run an audit</h2>
+          <p class="scan-sub">Start with a synthetic scenario — one click, no key needed — or scan your own documents in live mode.</p>
+        </div>
+        <span class="local-note">Local MVP · nothing you upload is stored</span>
+      </div>
+
+      <div class="demo-row">
+        <button class="demo-btn" id="demo-cloudnote_en" data-demo="cloudnote_en" type="button">
+          <span class="demo-tag">1-Click Demo</span>
+          <strong class="demo-name">CloudNote <em>(EN)</em></strong>
+          <span class="demo-desc">“Cancel anytime, free.” vs. a 30% early-termination fee</span>
+          <span class="demo-go" aria-hidden="true">Run audit →</span>
+        </button>
+        <button class="demo-btn" id="demo-harunote_kr" data-demo="harunote_kr" type="button">
+          <span class="demo-tag">1-Click Demo</span>
+          <strong class="demo-name">Haru Note <em>(KR)</em></strong>
+          <span class="demo-desc">“언제든 무료로 해지” vs. 잔여 요금 30% 위약금</span>
+          <span class="demo-go" aria-hidden="true">Run audit →</span>
+        </button>
+      </div>
+
+      <details class="live-box" id="live-box">
+        <summary>
+          <span class="live-summary-main">Or scan your own screen + terms</span>
+          <span class="live-summary-state" id="live-state">Live mode unavailable</span>
+        </summary>
+        <div class="live-body">
+          <div class="drop-grid">
+            <div class="drop-col">
+              <label class="drop-label" for="screen-file">What made you click <small>checkout / payment screen</small></label>
+              <div class="dropzone" id="screen-drop" data-side="screen" tabindex="0">
+                <input type="file" id="screen-file" accept="image/*,.txt,.md" multiple hidden>
+                <div class="drop-empty">
+                  <span class="drop-ico">⇪</span>
+                  <span>Drop images or <code>.txt</code>, or click to choose</span>
+                </div>
+                <div class="drop-files" id="screen-files"></div>
+              </div>
+              <textarea id="screen-text" class="paste-box" rows="3" placeholder="…or paste the screen text (optional if you added a screenshot)"></textarea>
+            </div>
+            <div class="drop-col">
+              <label class="drop-label" for="terms-file">What you actually signed <small>terms of service</small></label>
+              <div class="dropzone" id="terms-drop" data-side="terms" tabindex="0">
+                <input type="file" id="terms-file" accept="image/*,.txt,.md" multiple hidden>
+                <div class="drop-empty">
+                  <span class="drop-ico">⇪</span>
+                  <span>Drop images or <code>.txt</code>, or click to choose</span>
+                </div>
+                <div class="drop-files" id="terms-files"></div>
+              </div>
+              <textarea id="terms-text" class="paste-box" rows="4" placeholder="…or paste the terms text (optional if you added page images)"></textarea>
+            </div>
+          </div>
+
+          <form class="contract-form" id="contract-form" autocomplete="off">
+            <div class="form-caption">Contract numbers for the loss calculator <small>optional — used only by the Python calculator</small></div>
+            <label>Service name<input id="f-service" type="text" placeholder="Your service" maxlength="80"></label>
+            <label>UI language
+              <select id="f-locale">
+                <option value="en">English</option>
+                <option value="ko">한국어</option>
+              </select>
+            </label>
+            <label>Monthly fee<input id="f-fee" type="number" min="0.01" step="0.01" value="9900"></label>
+            <label>Currency
+              <select id="f-currency">
+                <option value="KRW">KRW ₩</option>
+                <option value="USD">USD $</option>
+                <option value="EUR">EUR €</option>
+              </select>
+            </label>
+            <label>Commitment (months)<input id="f-months" type="number" min="1" max="120" step="1" value="12"></label>
+            <label>Penalty rate (%)<input id="f-rate" type="number" min="0" max="100" step="0.5" value="30"></label>
+            <label>Withdrawal window (days)<input id="f-window" type="number" min="0" max="90" step="1" value="7"></label>
+            <label>Days elapsed<input id="f-elapsed" type="number" min="0" step="1" value="5"></label>
+          </form>
+
+          <div class="live-actions">
+            <button id="run-live" class="btn btn-primary" type="button" disabled>Run live scan</button>
+            <label class="triple-toggle"><input type="checkbox" id="f-triple"> Triple independent read <small>3 reads must agree, or the quote abstains — 7 model calls instead of 3</small></label>
+            <span id="live-hint" class="live-hint">Set <code>NEBIUS_API_KEY</code> on the server to enable live inference.</span>
+          </div>
+          <p id="live-error" class="live-error hidden" role="alert"></p>
+        </div>
+      </details>
+
+      <p id="scan-hint" class="scan-hint"></p>
+    </section>
+
+    <section id="results" class="results hidden" aria-live="polite">
+      <div class="result-meta" id="result-meta"></div>
+
+      <!-- D1 · hero -->
+      <section id="contradictions" class="panel report-panel hero-panel">
+        <div class="section-head">
+          <span class="step">01</span>
+          <div>
+            <h2>Promise vs. Print</h2>
+            <p>What made you click, on the left. What you actually signed, on the right. Every pair carries an evidence status — product/plan, applies-to, conditions, quote and location each checked in code. Pick a pair and both sides light up.</p>
+          </div>
+          <div class="section-badge" id="d1-count"></div>
+        </div>
+        <div class="d1-grid">
+          <div class="doc-panel">
+            <div class="doc-head">
+              <h3>What Made You Click</h3>
+              <span class="doc-tag" id="screen-title"></span>
+            </div>
+            <div class="screen-frame" id="screen-frame">
+              <img id="screen-img" alt="Checkout screen under audit" hidden>
+              <div id="screen-overlay" class="screen-overlay"></div>
+              <div id="screen-fallback" class="screen-fallback hidden"></div>
+            </div>
+            <p class="doc-foot" id="screen-foot"></p>
+            <div id="location-chips" class="loc-chips"></div>
+          </div>
+
+          <div class="pairs-col">
+            <div class="pairs-title">
+              <span>Conflict pairs</span>
+              <span class="pairs-count" id="pairs-count"></span>
+            </div>
+            <div id="pairs-list" class="pairs-list"></div>
+            <div id="abstain-list" class="abstain-list"></div>
+            <div id="not-issued" class="not-issued"></div>
+            <div id="verifier-box" class="verifier-box"></div>
+          </div>
+
+          <div class="doc-panel paper">
+            <div class="doc-head">
+              <h3>What You Actually Signed</h3>
+              <span class="doc-tag dark" id="terms-title"></span>
+            </div>
+            <div class="terms-body" id="terms-body"></div>
+            <p class="doc-foot dark" id="terms-foot"></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- D2 / D3 as tidy tabs under the D1 hero -->
+      <div class="sub-tabs" role="tablist" aria-label="Supporting panels">
+        <button class="sub-tab active" role="tab" id="tab-gaps" data-tab="gaps" aria-selected="true" aria-controls="gaps">
+          <span class="tab-step">02</span> What's Missing <small>D2 · missing-clause audit</small>
+        </button>
+        <button class="sub-tab" role="tab" id="tab-exit" data-tab="exit" aria-selected="false" aria-controls="exit">
+          <span class="tab-step">03</span> The Cost of Leaving <small>D3 · exit cost + notice</small>
+        </button>
+      </div>
+
+      <!-- D2 -->
+      <section id="gaps" class="panel report-panel tab-panel active" role="tabpanel" aria-labelledby="tab-gaps">
+        <div class="section-head">
+          <span class="step">02</span>
+          <div>
+            <h2>What's Missing</h2>
+            <p>A four-state audit against the checklist for the scanned jurisdiction — US · FTC (FTC Act §5 · ROSCA §4/§5) by default, or the KR preset for Korean terms. The model is never allowed to state the law — statute text is quoted from its source and checked in code.</p>
+          </div>
+          <div class="section-badge" id="d2-total"></div>
+        </div>
+        <div class="law-status" id="law-status" aria-label="Statute status"></div>
+        <div class="audit-summary" id="audit-summary" role="group" aria-label="Filter by status"></div>
+        <div class="rules-grid" id="rules-grid"></div>
+      </section>
+
+      <!-- D3 -->
+      <section id="exit" class="panel report-panel tab-panel" role="tabpanel" aria-labelledby="tab-exit">
+        <div class="section-head">
+          <span class="step">03</span>
+          <div>
+            <h2>The Cost of Leaving</h2>
+            <p>Prices come from grounded clause quotes and are computed in Python (Decimal arithmetic) — never guessed by the model. Drag the slider to watch the fee change.</p>
+          </div>
+          <div class="section-badge" id="d3-basis"></div>
+        </div>
+        <div class="d3-grid">
+          <div class="calc-card">
+            <div class="calc-top">
+              <div>
+                <div class="calc-label" id="calc-label">Penalty if you cancel today</div>
+                <div class="calc-value" id="calc-value">—</div>
+                <div class="calc-sub" id="calc-sub"></div>
+              </div>
+              <div class="calc-pill" id="calc-window-pill"></div>
+            </div>
+            <div class="slider-wrap">
+              <div class="slider-head">
+                <label for="month-slider">Months into the commitment</label>
+                <span class="slider-val" id="slider-val">Month 0 · today</span>
+              </div>
+              <input type="range" id="month-slider" min="0" max="12" step="1" value="0">
+              <div class="slider-ticks" id="slider-ticks"></div>
+            </div>
+            <div class="calc-formula" id="calc-formula"></div>
+            <div class="calc-chart" id="calc-chart" aria-hidden="true"></div>
+            <div class="calc-inputs" id="calc-inputs"></div>
+            <p class="calc-method" id="calc-method"></p>
+          </div>
+
+          <div class="notice-card">
+            <div class="notice-head">
+              <div>
+                <div class="notice-eyebrow">Cancellation / withdrawal notice — draft</div>
+                <h3 id="notice-subject"></h3>
+              </div>
+              <span class="deadline-chip" id="notice-deadline"></span>
+            </div>
+            <textarea id="notice-body" class="notice-body" spellcheck="false" aria-label="Draft notice text"></textarea>
+            <div class="notice-actions">
+              <button class="btn btn-primary" id="copy-notice" type="button">Copy draft</button>
+              <button class="btn btn-ghost" id="download-notice" type="button">Download .txt</button>
+              <span class="notice-note">Every quote in the draft was verified above. Review it and fill in the placeholders before sending.</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">Clause<span>Gap</span></div>
+        <p>You clicked Agree. Here's what you actually agreed to. A local MVP for the Nebius AI Builder Hackathon.</p>
+      </div>
+      <div>
+        <h4>How it works</h4>
+        <p>Vision model: <code>nvidia/Nemotron-3.5-Super-VL</code> on Nebius Token Factory. Quotes, line-based locations, evidence status, audits and loss math are deterministic code — three independent reads must agree or the quote abstains.</p>
+      </div>
+      <div>
+        <h4>Honest limits</h4>
+        <p>Synthetic documents only in the demo. Not legal advice. A “Potentially Invalid” badge is a flag for review, not a court ruling. Live OCR accuracy has not been benchmarked here.</p>
+      </div>
+    </div>
+    <div class="footer-legal">MIT License · Copyright (c) 2026 logeu5 · No personal data is collected or stored by this server.</div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="/app.js"></script>
+</body>
+</html>

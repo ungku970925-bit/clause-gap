@@ -1,0 +1,18 @@
+# Clause Gap — Cloudflare Pages scaffold (EXAMPLE ONLY — nothing is deployed or connected).
+# Copy to `wrangler.toml` and fill values in at deploy time; never commit real values.
+
+name = "clause-gap"
+pages_build_output_dir = "public"
+compatibility_date = "2026-12-01"
+
+[vars]
+# Origin that runs the Python API (clause-gap/server.py behind a container / VM).
+# Placeholder uses the reserved .invalid domain — replace at deploy time.
+CLAUSE_GAP_API_ORIGIN = "https://api.example.invalid"
+
+# Secrets are NOT stored in this file. Set them on the Python origin only:
+#   NEBIUS_API_KEY  — Nebius Token Factory (model nvidia/Nemotron-3.5-Super-VL)
+#   TAVILY_API_KEY  — optional live statute re-check
+#
+# The Pages Function `functions/api/[[path]].js` forwards /api/* to
+# CLAUSE_GAP_API_ORIGIN. Static files are served from `public/`.
